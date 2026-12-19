@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Manzoor 👋
 
-<!--
-**M-Alizai/M-Alizai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Energy systems engineer | Optimisation & AI for the energy transition**
 
-Here are some ideas to get you started:
+I use optimisation and machine learning to tackle energy sector challenges, from energy system planning and renewable integration to demand forecasting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 MSc Energy Systems Engineering · BSc Mechanical Engineering
+- ⚡ Interests: energy system modelling, renewable energy, optimisation, AI for energy
+- 🔍 Currently exploring PhD opportunities in energy system optimisation and AI
+
+### Tools
+Python · PyPSA · pandas · scikit-learn · linear optimisation
+
+### Projects
+Coming soon: PyPSA energy system models and machine learning demand forecasting.
+
+### Contact
+### Contact
+[LinkedIn](https://www.linkedin.com/in/malizai) · [alizai91@gmail.com](mailto:alizai91@gmail.com)
