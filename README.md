@@ -6,7 +6,6 @@ I use optimisation and machine learning to tackle energy sector challenges, from
 
 - 🎓 MSc Energy Systems Engineering · BSc Mechanical Engineering
 - ⚡ Interests: energy system modelling, renewable energy, optimisation, AI for energy
-- 🔍 Currently exploring PhD opportunities in energy system optimisation and AI
 
 ### Tools
 Python · PyPSA · pandas · scikit-learn · linear optimisation
