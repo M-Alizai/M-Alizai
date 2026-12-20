@@ -13,6 +13,7 @@ Python · PyPSA · pandas · scikit-learn · linear optimisation
 ### Projects
 Coming soon: PyPSA energy system models and machine learning demand forecasting.
 - [Battery storage optimisation for Pakistan](https://github.com/M-Alizai/battery-optimisation-pakistan): year-long MILP scheduling a 1 GW / 2 GWh battery for daily peak shaving with solar and wind charging (Pyomo, HiGHS)
+- [Pakistan electricity demand forecasting](https://github.com/M-Alizai/pakistan-electricity-demand-forecasting): Random Forest and gradient boosting forecasts of national hourly demand, 4.6% day-ahead error (scikit-learn, ERA5)
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/malizai) · [alizai91@gmail.com](mailto:alizai91@gmail.com)
