@@ -14,5 +14,4 @@ Python · PyPSA · pandas · scikit-learn · linear optimisation
 Coming soon: PyPSA energy system models and machine learning demand forecasting.
 
 ### Contact
-### Contact
 [LinkedIn](https://www.linkedin.com/in/malizai) · [alizai91@gmail.com](mailto:alizai91@gmail.com)
