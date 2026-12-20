@@ -11,9 +11,10 @@ I use optimisation and machine learning to tackle energy sector challenges, from
 Python · PyPSA · pandas · scikit-learn · linear optimisation
 
 ### Projects
-Coming soon: PyPSA energy system models.
+Coming soon: Energy systems planning under uncertainty.
 - [Battery storage optimisation for Pakistan](https://github.com/M-Alizai/battery-optimisation-pakistan): year-long MILP scheduling a 1 GW / 2 GWh battery for daily peak shaving with solar and wind charging (Pyomo, HiGHS)
 - [Pakistan electricity demand forecasting](https://github.com/M-Alizai/pakistan-electricity-demand-forecasting): Random Forest and gradient boosting forecasts of national hourly demand, 4.6% day-ahead error (scikit-learn, ERA5)
+- [Karachi power system capacity expansion](https://github.com/M-Alizai/KE-capacity-expansion-pypsa): PyPSA dispatch and multi-period expansion model, 2025–2035 (PyPSA, HiGHS)
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/malizai) · [alizai91@gmail.com](mailto:alizai91@gmail.com)
